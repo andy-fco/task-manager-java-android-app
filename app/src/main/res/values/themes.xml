@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TaskManager" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/onPrimary</item>
+        <item name="android:colorBackground">#161B1F</item>
+        <item name="android:textColor">@color/onPrimary</item>
+
+        <item name="colorAccent">@color/primary</item>
+
+
+        <item name="colorControlNormal">@color/secondary</item>
+        <item name="colorControlActivated">@color/primary</item>
+
+
+    </style>
+
+    <style name="Theme.TaskManager" parent="Base.Theme.TaskManager" />
+</resources>

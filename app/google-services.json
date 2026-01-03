@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "149934960854",
+    "project_id": "taskmanager-davinci",
+    "storage_bucket": "taskmanager-davinci.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149934960854:android:88a64653080857644b5977",
+        "android_client_info": {
+          "package_name": "com.example.taskmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEBTk9Rvb53dbJNhuCzVZoE3i27gp4lxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149934960854:android:781ab352de1986464b5977",
+        "android_client_info": {
+          "package_name": "com.example.taskmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEBTk9Rvb53dbJNhuCzVZoE3i27gp4lxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
